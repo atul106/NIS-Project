@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find jobs and apply easily with KVB Staffing Solutions.">
+  <meta name="keywords" content="job search, staffing jobs, temporary jobs, India">
+  <title>Jobs - NIS Staffing Solutions</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/dist/email.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">NIS Staffing</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="jobs.html" class="active">Jobs</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="contacts.html">Contact</a></li>
+      </ul>
+      <div class="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <section class="jobs">
+    <h1>Find Your Dream Job</h1>
+    <input type="text" id="job-search" placeholder="Search jobs by title or location...">
+    <div id="job-listings" class="job-grid"></div>
+
+    <h2>Apply Now</h2>
+    <form id="job-application-form">
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="Job Role" placeholder="Job Role" required>
+      <input type="file" name="resume" accept=".pdf,.doc,.docx" required>
+      <textarea name="message" placeholder="Why are you a good fit?" required></textarea>
+      <button type="submit" class="cta-button">Submit Application</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 NIS Staffing Solutions. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="contacts.html">Contact</a>
+      </div>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
